@@ -1,10 +1,23 @@
+<h1 align="center">
+Cross-Terrain Tactical Intent Recognition for Maneuvering Units via Fine-Tuned Language Models on Numeric Tables
+</h1>
+
+<p align="center">
+Zirui Jiang, Luzhen Liu, Yun Ling, Tingting Zhang, Dapeng Chen*, and Jia Liu<br>
+Nanjing University of Information Science and Technology
+</p>
+
+---
+
+<h2 align="center">ABSTRACT</h2>
+Inferring the tactical intent of non-cooperative maneuvering units from short trajectories is essential for battlefield situational awareness and command-and-control decision support. Existing data-driven recognizers are predominantly evaluated on splits of a single simulated dataset, leaving unseen-terrain generalization and opponent-behavior mismatch largely untested, whereas model-driven inverse planners require opponent planning rules rarely available in adversarial settings. This article presents a cross-terrain tactical intent recognition method called TacTab, which converts egocentric unit kinematics and local terrain patches into structured numeric tables, adapts a pretrained seven-billion-parameter language model via low-rank adaptation, and classifies intents by candidate label log-likelihood without planner inputs at inference. Under a leakage-controlled map-disjoint protocol across 15 multi-arena maps with randomized targets and shortcut audits, model selection is locked before testing. On three unseen test maps, TacTab achieves a pooled macro-averaged F1 score of 0.904, exceeding a gated recurrent unit baseline by 0.041 and surpassing all task-adapted scratch-trained comparison recognizers, including recent aerospace maneuvering-target architectures. Exploratory analyses show that TacTab matches a privileged inverse planner at 16 and 8 frames, exceeds it at 2 and 4 frames, and defines a single-device accuracy-versus-latency frontier across model scales, while line-of-sight occlusion remains a shared bottleneck.
+
+---
+
+
 # TacTab: Cross-Terrain Tactical Intent Recognition for Maneuvering Units
 
 Official source code, benchmark configurations, frozen validation-only model-selection records, SHA-256 data manifests, and single-GPU inference benchmarking scripts for:
-
-> **Cross-Terrain Tactical Intent Recognition for Maneuvering Units via Fine-Tuned Language Models on Numeric Tables**  
-> Zirui Jiang, Jia Liu, and Dapeng Chen  
-> *Submitted to IEEE Transactions on Aerospace and Electronic Systems (IEEE TAES)*
 
 ---
 
